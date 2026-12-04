@@ -1,0 +1,664 @@
+{
+ "surum": "1.0",
+ "ad": "mcpasayigit/Retina@main",
+ "kaynak": "dal main, commit 35da3f0",
+ "alan_adi": "retina-gm.com",
+ "tarih": "2026-12-04T20:35:42+00:00",
+ "dosya_sayisi": 1450,
+ "ozet": {
+  "yüksek": 0,
+  "orta": 0,
+  "düşük": 2,
+  "bilgi": 2
+ },
+ "clamav": {
+  "var": true,
+  "tarandi": "1447",
+  "bulasik": "0",
+  "veri": "372.87 MiB",
+  "sure": "100.150 sec (1 m 40 s)",
+  "surum": "ClamAV 1.5.4/28201/Fri Dec  4 06:28:40 2026",
+  "imza": "3628216"
+ },
+ "butunluk": [
+  {
+   "bilesen": "WordPress çekirdeği",
+   "surum": "7.0",
+   "karsilastirilan": 16,
+   "eslesen": 16,
+   "farkli": 0,
+   "listede_yok": 0
+  },
+  {
+   "bilesen": "eklenti: formcraft3",
+   "surum": "3.6,7.0",
+   "not": "wordpress.org'da bulunamadı (ticari/özel eklenti): dosyalar yalnızca gizleme taramasından geçti"
+  },
+  {
+   "bilesen": "eklenti: fresh-framework",
+   "surum": "1.43.0,7.0",
+   "not": "wordpress.org'da bulunamadı (ticari/özel eklenti): dosyalar yalnızca gizleme taramasından geçti"
+  },
+  {
+   "bilesen": "eklenti: gtranslate",
+   "surum": "3.1.2",
+   "karsilastirilan": 12,
+   "eslesen": 12,
+   "farkli": 0,
+   "not": ""
+  },
+  {
+   "bilesen": "eklenti: swifty-bar",
+   "surum": "1.2.11",
+   "karsilastirilan": 6,
+   "eslesen": 6,
+   "farkli": 0,
+   "not": ""
+  },
+  {
+   "bilesen": "eklenti: visual-form-builder-pro",
+   "surum": "1.9.0,20141015",
+   "not": "wordpress.org'da bulunamadı (ticari/özel eklenti): dosyalar yalnızca gizleme taramasından geçti"
+  },
+  {
+   "bilesen": "tema: ark",
+   "surum": "7.0",
+   "not": "özel/ticari tema: resmi sağlama listesi yok, yalnızca gizleme taramasından geçti"
+  }
+ ],
+ "gtm": [
+  {
+   "id": "GTM-PC5KL729",
+   "sayfa": 103,
+   "http": 200,
+   "bayt": 434713,
+   "sha256": "5354cbf7f9a3f8ca",
+   "etiket_turleri": {
+    "__u": 4,
+    "__awct": 3,
+    "__lcl": 3,
+    "__e": 2,
+    "__v": 2,
+    "__f": 1,
+    "__gclidw": 1,
+    "__fsl": 1
+   },
+   "yayin_surumu": "6",
+   "ozel_kod_parcasi": 0,
+   "yabanci_alan_ozel_kod": [],
+   "yabanci_alan_diger": [],
+   "kod_skoru": 0
+  }
+ ],
+ "dogrulanan_dosya": 34,
+ "dis_kontrol": {
+  "yollar": [
+   {
+    "yol": "shell.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "c99.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "r57.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wso.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "alfa.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "up.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "uploader.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "cmd.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "x.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "1.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-content/uploads/shell.php",
+    "tur": "shell",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-content/uploads/up.php",
+    "tur": "shell",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-content/plugins/shell.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-includes/shell.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "cgi-bin/shell.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-config.php",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-config.php.bak",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-config.php.old",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-config.php~",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": ".env",
+    "tur": "gizli",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": ".git/config",
+    "tur": "gizli",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": ".git/HEAD",
+    "tur": "gizli",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": ".svn/entries",
+    "tur": "gizli",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": ".htaccess",
+    "tur": "gizli",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "backup.zip",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "backup.sql",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "database.sql",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "db.sql",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "site.zip",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "www.zip",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "public_html.zip",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-content/debug.log",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "error_log",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "phpinfo.php",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "info.php",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "test.php",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-login.php",
+    "tur": "bilgi",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "xmlrpc.php",
+    "tur": "bilgi",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-admin/",
+    "tur": "bilgi",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-json/",
+    "tur": "bilgi",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-admin/admin-ajax.php",
+    "tur": "bilgi",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "readme.html",
+    "tur": "bilgi",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "license.txt",
+    "tur": "bilgi",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-content/",
+    "tur": "bilgi",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-content/uploads/",
+    "tur": "bilgi",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-includes/",
+    "tur": "bilgi",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "robots.txt",
+    "tur": "var",
+    "durum": 200,
+    "tip": "text/plain",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "sitemap.xml",
+    "tur": "var",
+    "durum": 200,
+    "tip": "application/xml",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "ads.txt",
+    "tur": "var",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   }
+  ],
+  "sucuri": {
+   "http": 200,
+   "warnings": {
+    "site_issue": [
+     {
+      "msg": "403 Forbidden",
+      "type": "Site issue",
+      "info_url": "https://labs.sucuri.net/signatures/sitecheck/warning-400/?403",
+      "location": "https://retina-gm.com/hakkimizda/kalite-politikamiz/"
+     },
+     {
+      "msg": "403 Forbidden",
+      "type": "Site issue",
+      "info_url": "https://labs.sucuri.net/signatures/sitecheck/warning-400/?403",
+      "location": "https://retina-gm.com/hakkimizda/organizasyon-semasi/"
+     }
+    ]
+   },
+   "recommendations": {
+    "tls_minor": {
+     "no_stapled_ocsp": {}
+    },
+    "headers_minor": {
+     "csp": {
+      "details": "script-src, object-src, base-uri, frame-src"
+     },
+     "no_csp": {},
+     "x_frame_options": {},
+     "x_content_type_options": {},
+     "strict_transport_security": {}
+    },
+    "security_minor": {
+     "needs_waf": {}
+    }
+   },
+   "scan": {
+    "db_date": "2026-11-18T19:55:15Z",
+    "version": "2.15",
+    "duration": 1.875,
+    "last_scan": "2026-12-04T10:31:06Z"
+   }
+  },
+  "ioc": [],
+  "kanarya": {
+   "basta": [
+    [
+     404,
+     "text/html",
+     60000
+    ],
+    [
+     404,
+     "text/html",
+     60000
+    ],
+    [
+     404,
+     "text/html",
+     60000
+    ]
+   ],
+   "sonda": [
+    [
+     404,
+     "text/html",
+     60000
+    ],
+    [
+     404,
+     "text/html",
+     60000
+    ]
+   ]
+  },
+  "catch_all_sayisi": 0
+ },
+ "bulgular": [
+  {
+   "sev": "düşük",
+   "kural": "MAGIC",
+   "baslik": "Yanlış uzantılı görsel (içerik gerçek bir görsel, adı başka uzantıda)",
+   "dosyalar": [
+    "wp-content/uploads/2016/08/artwork-01-1.png",
+    "wp-content/uploads/2016/08/logo-default-1.png",
+    "wp-content/uploads/2016/08/logo-default-white-1.png",
+    "wp-content/uploads/2016/08/world-map-1.png",
+    "wp-content/uploads/2016/09/germany-1.png",
+    "wp-content/uploads/2016/09/russia-1.png",
+    "wp-content/uploads/2016/09/spain-1.png"
+   ],
+   "adet": 7,
+   "kanit": "içerik: JPEG · ffd8ffe000104a464946000101000001",
+   "aciklama": "",
+   "dosya_sayisi": 7
+  },
+  {
+   "sev": "düşük",
+   "kural": "NADIR_LINK",
+   "baslik": "Az sayfada (en çok 3) geçen yabancı bağlantılar: 3 alan adı (gözden geçirin)",
+   "dosyalar": [
+    "iletisim/index.html",
+    "index.html",
+    "kadromuz/index.html",
+    "kisisel-verilerin-korunmasi-ve-islenmesi-politikasi/index.html"
+   ],
+   "adet": 5,
+   "kanit": "goo.gl, suleymankaynak.com, www.anayasa.gov.tr",
+   "aciklama": "Çoğu haber/kaynak göstergesi gibi meşru olabilir; tanımadığınız bir alan adı varsa bakın.",
+   "dosya_sayisi": 4
+  },
+  {
+   "sev": "bilgi",
+   "kural": "BOS_DOSYA",
+   "baslik": "Boş dosya",
+   "dosyalar": [
+    ".nojekyll",
+    "wp-content/uploads/2019/02/20190206_195330-e1549571938269.jpg",
+    "wp-content/uploads/2019/02/20190206_195508-e1549571889560.jpg"
+   ],
+   "adet": 3,
+   "kanit": "",
+   "aciklama": "",
+   "dosya_sayisi": 3
+  },
+  {
+   "sev": "bilgi",
+   "kural": "META_REFRESH_IC",
+   "baslik": "Sayfa sitenin kendi içinde başka adrese yönlendiriyor (meta refresh)",
+   "dosyalar": [
+    "hastaliklar/katarakt/index.html"
+   ],
+   "adet": 1,
+   "kanit": "satır 1: 0; url=/katarakt/",
+   "aciklama": "",
+   "dosya_sayisi": 1
+  }
+ ],
+ "dis_sunucular": {
+  "script": {
+   "www.googletagmanager.com": [
+    "1-retina-kultur-ve-bilim-sohbeti/index.html",
+    "10-kultur-ve-bilim-sohbeti/index.html",
+    "12-kultur-ve-bilim-sohbeti/index.html",
+    "13-kultur-ve-bilim-sohbeti/index.html",
+    "14-kultur-ve-bilim-sohbeti/index.html"
+   ],
+   "maps.googleapis.com": [
+    "retina-kultur-ve-bilim-sohbetleri/index.html"
+   ]
+  },
+  "iframe": {
+   "www.googletagmanager.com": [
+    "1-retina-kultur-ve-bilim-sohbeti/index.html",
+    "10-kultur-ve-bilim-sohbeti/index.html",
+    "12-kultur-ve-bilim-sohbeti/index.html",
+    "13-kultur-ve-bilim-sohbeti/index.html",
+    "14-kultur-ve-bilim-sohbeti/index.html"
+   ],
+   "www.youtube.com": [
+    "hakkimizda/retina-tv/index.html"
+   ],
+   "www.google.com": [
+    "iletisim/index.html",
+    "index.html",
+    "online-bilgi/index.html"
+   ]
+  },
+  "stil": {
+   "fonts.googleapis.com": [
+    "1-retina-kultur-ve-bilim-sohbeti/index.html",
+    "10-kultur-ve-bilim-sohbeti/index.html",
+    "12-kultur-ve-bilim-sohbeti/index.html",
+    "13-kultur-ve-bilim-sohbeti/index.html",
+    "14-kultur-ve-bilim-sohbeti/index.html"
+   ]
+  },
+  "a": {
+   "www.facebook.com": [
+    "10-kultur-ve-bilim-sohbeti/index.html",
+    "404.html",
+    "asrs-2014-annual-meeting-san-diego-amerikada-yapildi/index.html",
+    "astigmatizma/index.html",
+    "dokumanlar/index.html"
+   ],
+   "www.instagram.com": [
+    "10-kultur-ve-bilim-sohbeti/index.html",
+    "404.html",
+    "asrs-2014-annual-meeting-san-diego-amerikada-yapildi/index.html",
+    "astigmatizma/index.html",
+    "dokumanlar/index.html"
+   ],
+   "twitter.com": [
+    "10-kultur-ve-bilim-sohbeti/index.html",
+    "404.html",
+    "asrs-2014-annual-meeting-san-diego-amerikada-yapildi/index.html",
+    "astigmatizma/index.html",
+    "dokumanlar/index.html"
+   ],
+   "www.google.com": [
+    "iletisim/index.html",
+    "index.html",
+    "online-bilgi/index.html"
+   ],
+   "goo.gl": [
+    "iletisim/index.html",
+    "index.html"
+   ],
+   "youtube.com": [
+    "index.html"
+   ],
+   "suleymankaynak.com": [
+    "kadromuz/index.html"
+   ],
+   "www.anayasa.gov.tr": [
+    "kisisel-verilerin-korunmasi-ve-islenmesi-politikasi/index.html"
+   ]
+  },
+  "görsel/medya": {
+   "www.suleymankaynak.com": [
+    "kadromuz/prof-dr-suleyman-kaynak/index.html"
+   ]
+  }
+ },
+ "hatalar": []
+}
