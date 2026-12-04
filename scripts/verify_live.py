@@ -3,8 +3,9 @@
 Canlı site kontrolü (ek paket gerektirmez).
 
 report/manifest.json'daki her dosyayı sunucudan çeker ve SHA-256 değerini kopyayla karşılaştırır.
-Ayrıca yönlendirmeleri (http -> https, www -> çıplak alan adı), 404 sayfasını ve dışarıdan
-görünmemesi gereken yolları dener.
+Ayrıca yönlendirmeleri (http -> https, www -> çıplak alan adı), 404 sayfasını, dışarıdan
+görünmemesi gereken yolları ve deploy/silinecekler.txt'teki kaldırılmış sayfaların artık
+açılmadığını (404) dener.
 
   python3 scripts/verify_live.py --host retina-gm.com [--ip 1.2.3.4] [--limit N]
 
@@ -136,7 +137,30 @@ def check_entry(cfg, url, rec):
     return None
 
 
-def behaviour_checks(cfg, manifest, site404):
+def load_removed(path):
+    """deploy/silinecekler.txt'teki klasörleri istek yollarına çevirir (Türkçe/Kiril karakterler % ile kodlanır)."""
+    if not path or not os.path.isfile(path):
+        return []
+    out = []
+    for line in open(path, encoding="utf-8"):
+        d = line.strip()
+        if d and not d.startswith("#"):
+            out.append("/" + urllib.parse.quote(d.strip("/"), safe="/") + "/")
+    return out
+
+
+def removed_check(cfg, paths):
+    """Kaldırılmış sayfalardan hâlâ 404/410 vermeyenleri [(yol, durum)] olarak döndürür."""
+    def one(p):
+        st, _h, _b, err = fetch_retry(cfg, p, tries=2)
+        return p, ("hata: " + err if err else st)
+
+    with cf.ThreadPoolExecutor(max_workers=6) as ex:
+        res = list(ex.map(one, paths))
+    return [(urllib.parse.unquote(p), st) for p, st in res if st not in (404, 410)]
+
+
+def behaviour_checks(cfg, manifest, site404, removed=()):
     h = cfg.host
     out = []
 
@@ -179,6 +203,12 @@ def behaviour_checks(cfg, manifest, site404):
             exposed.append(p)
     add("Depo dosyaları ve WordPress giriş yolları dışarıdan görünmüyor", not exposed,
         "Açık görünenler: " + ", ".join(exposed) if exposed else "hepsi 404/yönlendirme")
+
+    if removed:
+        bad = removed_check(cfg, removed)
+        add("Kaldırılan %d spam/boş arşiv sayfası canlıdan kalkmış (404)" % len(removed), not bad,
+            ("Hâlâ açılan veya beklenmedik yanıt veren: " + ", ".join("%s (HTTP %s)" % b for b in bad[:6])
+             + (" ... (+%d)" % (len(bad) - 6) if len(bad) > 6 else "")) if bad else "hepsi 404")
     return out
 
 
@@ -188,6 +218,8 @@ def main():
     ap.add_argument("--ip", default="")
     ap.add_argument("--manifest", default="report/manifest.json")
     ap.add_argument("--site-dir", default="site")
+    ap.add_argument("--removed", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "deploy", "silinecekler.txt"),
+                    help="depodan kaldırılmış sayfaların listesi (varsa bunların 404 verdiği denetlenir)")
     ap.add_argument("--workers", type=int, default=12)
     ap.add_argument("--limit", type=int, default=0, help="yalnızca bu kadar dosyayı (dağıtılmış örnek) dene; 0 = hepsi")
     ap.add_argument("--http-port", type=int, default=80)
@@ -226,7 +258,7 @@ def main():
                 (warnings if res[0] == "uyari" else problems).append(res)
             if done % 200 == 0:
                 print("  ... %d/%d (sorun %d)" % (done, len(items), len(problems)), flush=True)
-    behav = behaviour_checks(cfg, manifest, site404)
+    behav = behaviour_checks(cfg, manifest, site404, load_removed(a.removed))
     secs = time.time() - t0
 
     counts = {}

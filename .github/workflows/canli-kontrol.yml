@@ -40,6 +40,7 @@ jobs:
           sparse-checkout: |
             /scripts/
             /report/
+            /deploy/silinecekler.txt
             /site/404.html
           sparse-checkout-cone-mode: false
 
