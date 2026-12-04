@@ -1,0 +1,1 @@
+ÖZET yüksek=0 orta=0 düşük=2 bilgi=2 | dosya=1452 doğrulanan=34 | 16 sn
