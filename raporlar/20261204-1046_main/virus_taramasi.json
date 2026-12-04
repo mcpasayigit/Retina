@@ -1,0 +1,851 @@
+{
+ "surum": "1.0",
+ "ad": "mcpasayigit/Retina@main",
+ "kaynak": "dal main, commit ada3e8c",
+ "alan_adi": "retina-gm.com",
+ "tarih": "2026-12-04T10:46:33+00:00",
+ "dosya_sayisi": 1507,
+ "ozet": {
+  "yüksek": 7,
+  "orta": 2,
+  "düşük": 2,
+  "bilgi": 2
+ },
+ "clamav": {
+  "var": true,
+  "tarandi": "1504",
+  "bulasik": "0",
+  "veri": "377.68 MiB",
+  "sure": "98.096 sec (1 m 38 s)",
+  "surum": "ClamAV 1.5.4/28201/Fri Dec  4 06:28:40 2026",
+  "imza": "3628216"
+ },
+ "butunluk": [
+  {
+   "bilesen": "WordPress çekirdeği",
+   "surum": "7.0",
+   "karsilastirilan": 16,
+   "eslesen": 16,
+   "farkli": 0,
+   "listede_yok": 0
+  },
+  {
+   "bilesen": "eklenti: formcraft3",
+   "surum": "3.6,7.0",
+   "not": "wordpress.org'da bulunamadı (ticari/özel eklenti): dosyalar yalnızca gizleme taramasından geçti"
+  },
+  {
+   "bilesen": "eklenti: fresh-framework",
+   "surum": "1.43.0,7.0",
+   "not": "wordpress.org'da bulunamadı (ticari/özel eklenti): dosyalar yalnızca gizleme taramasından geçti"
+  },
+  {
+   "bilesen": "eklenti: gtranslate",
+   "surum": "3.1.2",
+   "karsilastirilan": 12,
+   "eslesen": 12,
+   "farkli": 0,
+   "not": ""
+  },
+  {
+   "bilesen": "eklenti: swifty-bar",
+   "surum": "1.2.11",
+   "karsilastirilan": 6,
+   "eslesen": 6,
+   "farkli": 0,
+   "not": ""
+  },
+  {
+   "bilesen": "eklenti: visual-form-builder-pro",
+   "surum": "1.9.0,20141015",
+   "not": "wordpress.org'da bulunamadı (ticari/özel eklenti): dosyalar yalnızca gizleme taramasından geçti"
+  },
+  {
+   "bilesen": "tema: ark",
+   "surum": "7.0",
+   "not": "özel/ticari tema: resmi sağlama listesi yok, yalnızca gizleme taramasından geçti"
+  }
+ ],
+ "gtm": [
+  {
+   "id": "GTM-PC5KL729",
+   "sayfa": 160,
+   "http": 200,
+   "bayt": 434733,
+   "sha256": "80d3bba0094c3c21",
+   "etiket_turleri": {
+    "__u": 4,
+    "__awct": 3,
+    "__lcl": 3,
+    "__e": 2,
+    "__v": 2,
+    "__f": 1,
+    "__gclidw": 1,
+    "__fsl": 1
+   },
+   "ozel_kod_parcasi": 0,
+   "yabanci_alan_ozel_kod": [],
+   "yabanci_alan_diger": [
+    "cct.google"
+   ],
+   "kod_skoru": 0
+  }
+ ],
+ "dogrulanan_dosya": 34,
+ "dis_kontrol": {
+  "yollar": [
+   {
+    "yol": "shell.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "c99.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "r57.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wso.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "alfa.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "up.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "uploader.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "cmd.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "x.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "1.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-content/uploads/shell.php",
+    "tur": "shell",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-content/uploads/up.php",
+    "tur": "shell",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-content/plugins/shell.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-includes/shell.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "cgi-bin/shell.php",
+    "tur": "shell",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-config.php",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-config.php.bak",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-config.php.old",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-config.php~",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": ".env",
+    "tur": "gizli",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": ".git/config",
+    "tur": "gizli",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": ".git/HEAD",
+    "tur": "gizli",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": ".svn/entries",
+    "tur": "gizli",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": ".htaccess",
+    "tur": "gizli",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "backup.zip",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "backup.sql",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "database.sql",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "db.sql",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "site.zip",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "www.zip",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "public_html.zip",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-content/debug.log",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "error_log",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "phpinfo.php",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "info.php",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "test.php",
+    "tur": "gizli",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-login.php",
+    "tur": "bilgi",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "xmlrpc.php",
+    "tur": "bilgi",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-admin/",
+    "tur": "bilgi",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-json/",
+    "tur": "bilgi",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-admin/admin-ajax.php",
+    "tur": "bilgi",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "readme.html",
+    "tur": "bilgi",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "license.txt",
+    "tur": "bilgi",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-content/",
+    "tur": "bilgi",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-content/uploads/",
+    "tur": "bilgi",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "wp-includes/",
+    "tur": "bilgi",
+    "durum": 403,
+    "tip": "text/html",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "robots.txt",
+    "tur": "var",
+    "durum": 200,
+    "tip": "text/plain",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "sitemap.xml",
+    "tur": "var",
+    "durum": 200,
+    "tip": "application/xml",
+    "yonlendirme": ""
+   },
+   {
+    "yol": "ads.txt",
+    "tur": "var",
+    "durum": 404,
+    "tip": "text/html",
+    "yonlendirme": ""
+   }
+  ],
+  "sucuri": {
+   "http": 200,
+   "warnings": {
+    "site_issue": [
+     {
+      "msg": "403 Forbidden",
+      "type": "Site issue",
+      "info_url": "https://labs.sucuri.net/signatures/sitecheck/warning-400/?403",
+      "location": "https://retina-gm.com/hakkimizda/kalite-politikamiz/"
+     },
+     {
+      "msg": "403 Forbidden",
+      "type": "Site issue",
+      "info_url": "https://labs.sucuri.net/signatures/sitecheck/warning-400/?403",
+      "location": "https://retina-gm.com/hakkimizda/organizasyon-semasi/"
+     }
+    ]
+   },
+   "recommendations": {
+    "tls_minor": {
+     "no_stapled_ocsp": {}
+    },
+    "headers_minor": {
+     "csp": {
+      "details": "script-src, object-src, base-uri, frame-src"
+     },
+     "no_csp": {},
+     "x_frame_options": {},
+     "x_content_type_options": {},
+     "strict_transport_security": {}
+    },
+    "security_minor": {
+     "needs_waf": {}
+    }
+   },
+   "scan": {
+    "db_date": "2026-11-18T19:55:15Z",
+    "version": "2.15",
+    "duration": 1.875,
+    "last_scan": "2026-12-04T10:31:06Z"
+   }
+  },
+  "ioc": []
+ },
+ "bulgular": [
+  {
+   "sev": "yüksek",
+   "kural": "SPAM_BASLIK",
+   "baslik": "Sayfa başlığında kumar/spam anahtar kelimesi",
+   "dosyalar": [
+    "category/bcgame-71/index.html",
+    "category/buitenlandse-online-casino/index.html",
+    "category/casino/index.html",
+    "category/fairspin-casino/index.html",
+    "category/pari-pesa-in-z1/index.html",
+    "category/pinup/index.html",
+    "category/plinko-casino1/index.html",
+    "tag/bitzamo-casino/index.html",
+    "tag/bitzamo/index.html",
+    "tag/cat-casino/index.html",
+    "tag/emu-casino/index.html",
+    "tag/riobet/index.html",
+    "tag/selector-casino/index.html",
+    "tag/вход-на-сайт-казино-селектор/index.html",
+    "tag/казино-bitzamo/index.html",
+    "tag/казино-r7/index.html",
+    "tag/казино-кэт/index.html",
+    "tag/казино-онлайн-играть/index.html",
+    "tag/онлайн-казино-кэт/index.html",
+    "tag/официальный-сайт-казино-cat-casino/index.html",
+    "tag/пинко-казино-онлайн/index.html",
+    "tag/сайт-cat-casino/index.html",
+    "tag/селектор-казино/index.html"
+   ],
+   "adet": 23,
+   "kanit": "başlık: bcgame – Özel Retina Göz Hastalıkları Tıp Merkezi",
+   "aciklama": "",
+   "dosya_sayisi": 23
+  },
+  {
+   "sev": "yüksek",
+   "kural": "GIZLENMIS_LINK",
+   "baslik": "Yazıya uydurulmuş (renk/altçizgi gizlenmiş) yabancı bağlantı: bachelorarbeit-schreiben-lassen.com",
+   "dosyalar": [
+    "hastaliklar/allerjik-goz-rahatsizliklari/index.html"
+   ],
+   "adet": 1,
+   "kanit": "satır 182: <a href=\"https://bachelorarbeit-schreiben-lassen.com/doktorarbeit-schreiben-lassen/\" style=\"color: inherit;text-decoration: none\">doktorarbeit schreiben lassen</a>",
+   "aciklama": "Sayfa içeriğine sonradan eklenmiş SEO spam bağlantısı belirtisi: bağlantı normal metin gibi görünecek şekilde biçimlendirilmiş.",
+   "dosya_sayisi": 1
+  },
+  {
+   "sev": "yüksek",
+   "kural": "GIZLENMIS_LINK",
+   "baslik": "Yazıya uydurulmuş (renk/altçizgi gizlenmiş) yabancı bağlantı: bachelorarbeitenschreibenlassen.com",
+   "dosyalar": [
+    "katarakt-2/index.html"
+   ],
+   "adet": 1,
+   "kanit": "satır 176: <a href=\"https://bachelorarbeitenschreibenlassen.com/\" style=\"color: inherit;text-decoration: none\">bachelorarbeit schreiben lassen</a>",
+   "aciklama": "Sayfa içeriğine sonradan eklenmiş SEO spam bağlantısı belirtisi: bağlantı normal metin gibi görünecek şekilde biçimlendirilmiş.",
+   "dosya_sayisi": 1
+  },
+  {
+   "sev": "yüksek",
+   "kural": "GIZLENMIS_LINK",
+   "baslik": "Yazıya uydurulmuş (renk/altçizgi gizlenmiş) yabancı bağlantı: ghostwriter-deutschland.com",
+   "dosyalar": [
+    "goz-ici-lensi/index.html"
+   ],
+   "adet": 1,
+   "kanit": "satır 178: <a href=\"https://ghostwriter-deutschland.com/masterarbeit-schreiben-lassen/\" style=\"color: inherit;text-decoration: none\">masterarbeit schreiben lassen</a>",
+   "aciklama": "Sayfa içeriğine sonradan eklenmiş SEO spam bağlantısı belirtisi: bağlantı normal metin gibi görünecek şekilde biçimlendirilmiş.",
+   "dosya_sayisi": 1
+  },
+  {
+   "sev": "yüksek",
+   "kural": "GIZLENMIS_LINK",
+   "baslik": "Yazıya uydurulmuş (renk/altçizgi gizlenmiş) yabancı bağlantı: ghostwriter-wien.com",
+   "dosyalar": [
+    "gozluk-muayenesi-ve-refraksiyon-kusuru/index.html"
+   ],
+   "adet": 1,
+   "kanit": "satır 182: <a href=\"https://ghostwriter-wien.com/\" style=\"color: inherit;text-decoration: none\">ghostwriter österreich</a>",
+   "aciklama": "Sayfa içeriğine sonradan eklenmiş SEO spam bağlantısı belirtisi: bağlantı normal metin gibi görünecek şekilde biçimlendirilmiş.",
+   "dosya_sayisi": 1
+  },
+  {
+   "sev": "yüksek",
+   "kural": "GIZLENMIS_LINK",
+   "baslik": "Yazıya uydurulmuş (renk/altçizgi gizlenmiş) yabancı bağlantı: ghostwriterfacharbeit.de",
+   "dosyalar": [
+    "hakkimizda/index.html"
+   ],
+   "adet": 1,
+   "kanit": "satır 204: <a href=\"http://ghostwriterfacharbeit.de\" style=\"color: inherit;text-decoration: none\">ghostwriter facharbeit</a>",
+   "aciklama": "Sayfa içeriğine sonradan eklenmiş SEO spam bağlantısı belirtisi: bağlantı normal metin gibi görünecek şekilde biçimlendirilmiş.",
+   "dosya_sayisi": 1
+  },
+  {
+   "sev": "yüksek",
+   "kural": "GIZLENMIS_LINK",
+   "baslik": "Yazıya uydurulmuş (renk/altçizgi gizlenmiş) yabancı bağlantı: hausarbeit-ghostwriter.com",
+   "dosyalar": [
+    "hastaliklar/yasa-bagli-makula-hastaligi/index.html"
+   ],
+   "adet": 1,
+   "kanit": "satır 176: <a href=\"https://hausarbeit-ghostwriter.com/preise/\" style=\"color: inherit;text-decoration: none\">hausarbeit schreiben lassen</a>",
+   "aciklama": "Sayfa içeriğine sonradan eklenmiş SEO spam bağlantısı belirtisi: bağlantı normal metin gibi görünecek şekilde biçimlendirilmiş.",
+   "dosya_sayisi": 1
+  },
+  {
+   "sev": "orta",
+   "kural": "BOS_ARSIV",
+   "baslik": "Boş kategori/etiket arşiv sayfaları (yazısı olmayan; 57 sayfa, 29 tanesinde spam/yabancı yazı)",
+   "dosyalar": [
+    "category/1/index.html",
+    "category/2/index.html",
+    "category/a16z-generative-ai-2/index.html",
+    "category/anonymous/index.html",
+    "category/articles/index.html",
+    "category/bcgame-71/index.html",
+    "category/bez-rubriki/index.html",
+    "category/blog/index.html",
+    "category/bookkeeping-2/index.html",
+    "category/buitenlandse-online-casino/index.html",
+    "category/casino/index.html",
+    "category/containers/index.html",
+    "category/fairspin-casino/index.html",
+    "category/gambling/index.html",
+    "category/game/index.html",
+    "category/games/index.html",
+    "category/general/index.html",
+    "category/guide/index.html",
+    "category/it-vakansii/index.html",
+    "category/junemb/index.html",
+    "category/misc/index.html",
+    "category/new-folder/index.html",
+    "category/news/index.html",
+    "category/other/index.html",
+    "category/pablic/index.html",
+    "category/pari-pesa-in-z1/index.html",
+    "category/pinup/index.html",
+    "category/plinko-casino1/index.html",
+    "category/post/index.html",
+    "category/posts/index.html",
+    "category/reviews/index.html",
+    "category/slots/index.html",
+    "category/sober-living/index.html",
+    "category/story/index.html",
+    "category/top/index.html",
+    "category/uncategorized/index.html",
+    "category/updates/index.html",
+    "tag/bitzamo-casino/index.html",
+    "tag/bitzamo/index.html",
+    "tag/cat-casino/index.html",
+    "tag/emu-casino/index.html",
+    "tag/riobet/index.html",
+    "tag/selector-casino/index.html",
+    "tag/битзамо/index.html",
+    "tag/вход-на-сайт-казино-селектор/index.html",
+    "tag/казино-bitzamo/index.html",
+    "tag/казино-r7/index.html",
+    "tag/казино-кэт/index.html",
+    "tag/казино-онлайн-играть/index.html",
+    "tag/онлайн-казино-кэт/index.html",
+    "tag/официальный-сайт-казино-cat-casino/index.html",
+    "tag/пинко-казино-онлайн/index.html",
+    "tag/пинко-официальный-сайт/index.html",
+    "tag/риобет/index.html",
+    "tag/сайт-cat-casino/index.html",
+    "tag/селектор-казино/index.html",
+    "tag/селектор/index.html"
+   ],
+   "adet": 57,
+   "kanit": "başlık: 1 – Özel Retina Göz Hastalıkları Tıp Merkezi",
+   "aciklama": "Spam kampanyalarının bıraktığı terimler olabilir.",
+   "dosya_sayisi": 57
+  },
+  {
+   "sev": "orta",
+   "kural": "YABANCI_YAZI",
+   "baslik": "Sayfada beklenmeyen yazı sistemi: Kiril (Rusça vb.)",
+   "dosyalar": [
+    "category/bez-rubriki/index.html",
+    "category/it-vakansii/index.html",
+    "tag/битзамо/index.html",
+    "tag/вход-на-сайт-казино-селектор/index.html",
+    "tag/казино-bitzamo/index.html",
+    "tag/казино-r7/index.html",
+    "tag/казино-кэт/index.html",
+    "tag/казино-онлайн-играть/index.html",
+    "tag/онлайн-казино-кэт/index.html",
+    "tag/официальный-сайт-казино-cat-casino/index.html",
+    "tag/пинко-казино-онлайн/index.html",
+    "tag/пинко-официальный-сайт/index.html",
+    "tag/риобет/index.html",
+    "tag/селектор-казино/index.html",
+    "tag/селектор/index.html"
+   ],
+   "adet": 15,
+   "kanit": "başlık: ! Без рубрики – Özel Retina Göz Hastalıkları Tıp Merkezi | 30 karakter",
+   "aciklama": "",
+   "dosya_sayisi": 15
+  },
+  {
+   "sev": "düşük",
+   "kural": "MAGIC",
+   "baslik": "Yanlış uzantılı görsel (içerik gerçek bir görsel, adı başka uzantıda)",
+   "dosyalar": [
+    "wp-content/uploads/2016/08/artwork-01-1.png",
+    "wp-content/uploads/2016/08/logo-default-1.png",
+    "wp-content/uploads/2016/08/logo-default-white-1.png",
+    "wp-content/uploads/2016/08/world-map-1.png",
+    "wp-content/uploads/2016/09/germany-1.png",
+    "wp-content/uploads/2016/09/russia-1.png",
+    "wp-content/uploads/2016/09/spain-1.png"
+   ],
+   "adet": 7,
+   "kanit": "içerik: JPEG · ffd8ffe000104a464946000101000001",
+   "aciklama": "",
+   "dosya_sayisi": 7
+  },
+  {
+   "sev": "düşük",
+   "kural": "NADIR_LINK",
+   "baslik": "Az sayfada (en çok 3) geçen yabancı bağlantılar: 3 alan adı (gözden geçirin)",
+   "dosyalar": [
+    "iletisim/index.html",
+    "index.html",
+    "kadromuz/index.html",
+    "kisisel-verilerin-korunmasi-ve-islenmesi-politikasi/index.html"
+   ],
+   "adet": 5,
+   "kanit": "goo.gl, suleymankaynak.com, www.anayasa.gov.tr",
+   "aciklama": "Çoğu haber/kaynak göstergesi gibi meşru olabilir; tanımadığınız bir alan adı varsa bakın.",
+   "dosya_sayisi": 4
+  },
+  {
+   "sev": "bilgi",
+   "kural": "BOS_DOSYA",
+   "baslik": "Boş dosya",
+   "dosyalar": [
+    ".nojekyll",
+    "wp-content/uploads/2019/02/20190206_195330-e1549571938269.jpg",
+    "wp-content/uploads/2019/02/20190206_195508-e1549571889560.jpg"
+   ],
+   "adet": 3,
+   "kanit": "",
+   "aciklama": "",
+   "dosya_sayisi": 3
+  },
+  {
+   "sev": "bilgi",
+   "kural": "META_REFRESH_IC",
+   "baslik": "Sayfa sitenin kendi içinde başka adrese yönlendiriyor (meta refresh)",
+   "dosyalar": [
+    "hastaliklar/katarakt/index.html"
+   ],
+   "adet": 1,
+   "kanit": "satır 1: 0; url=/katarakt/",
+   "aciklama": "",
+   "dosya_sayisi": 1
+  }
+ ],
+ "dis_sunucular": {
+  "script": {
+   "www.googletagmanager.com": [
+    "1-retina-kultur-ve-bilim-sohbeti/index.html",
+    "10-kultur-ve-bilim-sohbeti/index.html",
+    "12-kultur-ve-bilim-sohbeti/index.html",
+    "13-kultur-ve-bilim-sohbeti/index.html",
+    "14-kultur-ve-bilim-sohbeti/index.html"
+   ],
+   "maps.googleapis.com": [
+    "retina-kultur-ve-bilim-sohbetleri/index.html"
+   ]
+  },
+  "iframe": {
+   "www.googletagmanager.com": [
+    "1-retina-kultur-ve-bilim-sohbeti/index.html",
+    "10-kultur-ve-bilim-sohbeti/index.html",
+    "12-kultur-ve-bilim-sohbeti/index.html",
+    "13-kultur-ve-bilim-sohbeti/index.html",
+    "14-kultur-ve-bilim-sohbeti/index.html"
+   ],
+   "www.youtube.com": [
+    "hakkimizda/retina-tv/index.html"
+   ],
+   "www.google.com": [
+    "iletisim/index.html",
+    "index.html",
+    "online-bilgi/index.html"
+   ]
+  },
+  "stil": {
+   "fonts.googleapis.com": [
+    "1-retina-kultur-ve-bilim-sohbeti/index.html",
+    "10-kultur-ve-bilim-sohbeti/index.html",
+    "12-kultur-ve-bilim-sohbeti/index.html",
+    "13-kultur-ve-bilim-sohbeti/index.html",
+    "14-kultur-ve-bilim-sohbeti/index.html"
+   ]
+  },
+  "a": {
+   "www.facebook.com": [
+    "10-kultur-ve-bilim-sohbeti/index.html",
+    "404.html",
+    "asrs-2014-annual-meeting-san-diego-amerikada-yapildi/index.html",
+    "astigmatizma/index.html",
+    "dokumanlar/index.html"
+   ],
+   "www.instagram.com": [
+    "10-kultur-ve-bilim-sohbeti/index.html",
+    "404.html",
+    "asrs-2014-annual-meeting-san-diego-amerikada-yapildi/index.html",
+    "astigmatizma/index.html",
+    "dokumanlar/index.html"
+   ],
+   "twitter.com": [
+    "10-kultur-ve-bilim-sohbeti/index.html",
+    "404.html",
+    "asrs-2014-annual-meeting-san-diego-amerikada-yapildi/index.html",
+    "astigmatizma/index.html",
+    "dokumanlar/index.html"
+   ],
+   "ghostwriter-deutschland.com": [
+    "goz-ici-lensi/index.html"
+   ],
+   "ghostwriter-wien.com": [
+    "gozluk-muayenesi-ve-refraksiyon-kusuru/index.html"
+   ],
+   "ghostwriterfacharbeit.de": [
+    "hakkimizda/index.html"
+   ],
+   "bachelorarbeit-schreiben-lassen.com": [
+    "hastaliklar/allerjik-goz-rahatsizliklari/index.html"
+   ],
+   "hausarbeit-ghostwriter.com": [
+    "hastaliklar/yasa-bagli-makula-hastaligi/index.html"
+   ],
+   "www.google.com": [
+    "iletisim/index.html",
+    "index.html",
+    "online-bilgi/index.html"
+   ],
+   "goo.gl": [
+    "iletisim/index.html",
+    "index.html"
+   ],
+   "youtube.com": [
+    "index.html"
+   ],
+   "suleymankaynak.com": [
+    "kadromuz/index.html"
+   ],
+   "bachelorarbeitenschreibenlassen.com": [
+    "katarakt-2/index.html"
+   ],
+   "www.anayasa.gov.tr": [
+    "kisisel-verilerin-korunmasi-ve-islenmesi-politikasi/index.html"
+   ]
+  },
+  "görsel/medya": {
+   "www.suleymankaynak.com": [
+    "kadromuz/prof-dr-suleyman-kaynak/index.html"
+   ]
+  }
+ },
+ "hatalar": []
+}
