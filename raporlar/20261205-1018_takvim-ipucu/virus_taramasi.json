@@ -1,0 +1,220 @@
+{
+ "surum": "1.0",
+ "ad": "mcpasayigit/Retina@takvim-ipucu",
+ "kaynak": "dal takvim-ipucu, commit 73dbfec",
+ "alan_adi": "retina-gm.com",
+ "tarih": "2026-12-05T10:18:47+00:00",
+ "dosya_sayisi": 1452,
+ "ozet": {
+  "yüksek": 0,
+  "orta": 0,
+  "düşük": 2,
+  "bilgi": 2
+ },
+ "clamav": {
+  "var": true,
+  "tarandi": "1449",
+  "bulasik": "0",
+  "veri": "374.01 MiB",
+  "sure": "67.999 sec (1 m 7 s)",
+  "surum": "ClamAV 1.5.4/28202/Sat Dec  5 06:24:21 2026",
+  "imza": "3628216"
+ },
+ "butunluk": [
+  {
+   "bilesen": "WordPress çekirdeği",
+   "surum": "7.0",
+   "karsilastirilan": 16,
+   "eslesen": 16,
+   "farkli": 0,
+   "listede_yok": 0
+  },
+  {
+   "bilesen": "eklenti: formcraft3",
+   "surum": "3.6,7.0",
+   "not": "wordpress.org'da bulunamadı (ticari/özel eklenti): dosyalar yalnızca gizleme taramasından geçti"
+  },
+  {
+   "bilesen": "eklenti: fresh-framework",
+   "surum": "1.43.0,7.0",
+   "not": "wordpress.org'da bulunamadı (ticari/özel eklenti): dosyalar yalnızca gizleme taramasından geçti"
+  },
+  {
+   "bilesen": "eklenti: gtranslate",
+   "surum": "3.1.2",
+   "karsilastirilan": 12,
+   "eslesen": 12,
+   "farkli": 0,
+   "not": ""
+  },
+  {
+   "bilesen": "eklenti: swifty-bar",
+   "surum": "1.2.11",
+   "karsilastirilan": 6,
+   "eslesen": 6,
+   "farkli": 0,
+   "not": ""
+  },
+  {
+   "bilesen": "eklenti: visual-form-builder-pro",
+   "surum": "1.9.0,20141015",
+   "not": "wordpress.org'da bulunamadı (ticari/özel eklenti): dosyalar yalnızca gizleme taramasından geçti"
+  },
+  {
+   "bilesen": "tema: ark",
+   "surum": "7.0",
+   "not": "özel/ticari tema: resmi sağlama listesi yok, yalnızca gizleme taramasından geçti"
+  }
+ ],
+ "gtm": null,
+ "dogrulanan_dosya": 34,
+ "dis_kontrol": {},
+ "bulgular": [
+  {
+   "sev": "düşük",
+   "kural": "MAGIC",
+   "baslik": "Yanlış uzantılı görsel (içerik gerçek bir görsel, adı başka uzantıda)",
+   "dosyalar": [
+    "wp-content/uploads/2016/08/artwork-01-1.png",
+    "wp-content/uploads/2016/08/logo-default-1.png",
+    "wp-content/uploads/2016/08/logo-default-white-1.png",
+    "wp-content/uploads/2016/08/world-map-1.png",
+    "wp-content/uploads/2016/09/germany-1.png",
+    "wp-content/uploads/2016/09/russia-1.png",
+    "wp-content/uploads/2016/09/spain-1.png"
+   ],
+   "adet": 7,
+   "kanit": "içerik: JPEG · ffd8ffe000104a464946000101000001",
+   "aciklama": "",
+   "dosya_sayisi": 7
+  },
+  {
+   "sev": "düşük",
+   "kural": "NADIR_LINK",
+   "baslik": "Az sayfada (en çok 3) geçen yabancı bağlantılar: 3 alan adı (gözden geçirin)",
+   "dosyalar": [
+    "iletisim/index.html",
+    "index.html",
+    "kadromuz/index.html",
+    "kisisel-verilerin-korunmasi-ve-islenmesi-politikasi/index.html"
+   ],
+   "adet": 5,
+   "kanit": "goo.gl, suleymankaynak.com, www.anayasa.gov.tr",
+   "aciklama": "Çoğu haber/kaynak göstergesi gibi meşru olabilir; tanımadığınız bir alan adı varsa bakın.",
+   "dosya_sayisi": 4
+  },
+  {
+   "sev": "bilgi",
+   "kural": "BOS_DOSYA",
+   "baslik": "Boş dosya",
+   "dosyalar": [
+    ".nojekyll",
+    "wp-content/uploads/2019/02/20190206_195330-e1549571938269.jpg",
+    "wp-content/uploads/2019/02/20190206_195508-e1549571889560.jpg"
+   ],
+   "adet": 3,
+   "kanit": "",
+   "aciklama": "",
+   "dosya_sayisi": 3
+  },
+  {
+   "sev": "bilgi",
+   "kural": "META_REFRESH_IC",
+   "baslik": "Sayfa sitenin kendi içinde başka adrese yönlendiriyor (meta refresh)",
+   "dosyalar": [
+    "hastaliklar/katarakt/index.html"
+   ],
+   "adet": 1,
+   "kanit": "satır 1: 0; url=/katarakt/",
+   "aciklama": "",
+   "dosya_sayisi": 1
+  }
+ ],
+ "dis_sunucular": {
+  "script": {
+   "www.googletagmanager.com": [
+    "1-retina-kultur-ve-bilim-sohbeti/index.html",
+    "10-kultur-ve-bilim-sohbeti/index.html",
+    "12-kultur-ve-bilim-sohbeti/index.html",
+    "13-kultur-ve-bilim-sohbeti/index.html",
+    "14-kultur-ve-bilim-sohbeti/index.html"
+   ],
+   "maps.googleapis.com": [
+    "retina-kultur-ve-bilim-sohbetleri/index.html"
+   ]
+  },
+  "iframe": {
+   "www.googletagmanager.com": [
+    "1-retina-kultur-ve-bilim-sohbeti/index.html",
+    "10-kultur-ve-bilim-sohbeti/index.html",
+    "12-kultur-ve-bilim-sohbeti/index.html",
+    "13-kultur-ve-bilim-sohbeti/index.html",
+    "14-kultur-ve-bilim-sohbeti/index.html"
+   ],
+   "www.youtube.com": [
+    "hakkimizda/retina-tv/index.html"
+   ],
+   "www.google.com": [
+    "iletisim/index.html",
+    "index.html",
+    "online-bilgi/index.html"
+   ]
+  },
+  "stil": {
+   "fonts.googleapis.com": [
+    "1-retina-kultur-ve-bilim-sohbeti/index.html",
+    "10-kultur-ve-bilim-sohbeti/index.html",
+    "12-kultur-ve-bilim-sohbeti/index.html",
+    "13-kultur-ve-bilim-sohbeti/index.html",
+    "14-kultur-ve-bilim-sohbeti/index.html"
+   ]
+  },
+  "a": {
+   "www.facebook.com": [
+    "10-kultur-ve-bilim-sohbeti/index.html",
+    "404.html",
+    "asrs-2014-annual-meeting-san-diego-amerikada-yapildi/index.html",
+    "astigmatizma/index.html",
+    "dokumanlar/index.html"
+   ],
+   "www.instagram.com": [
+    "10-kultur-ve-bilim-sohbeti/index.html",
+    "404.html",
+    "asrs-2014-annual-meeting-san-diego-amerikada-yapildi/index.html",
+    "astigmatizma/index.html",
+    "dokumanlar/index.html"
+   ],
+   "twitter.com": [
+    "10-kultur-ve-bilim-sohbeti/index.html",
+    "404.html",
+    "asrs-2014-annual-meeting-san-diego-amerikada-yapildi/index.html",
+    "astigmatizma/index.html",
+    "dokumanlar/index.html"
+   ],
+   "www.google.com": [
+    "iletisim/index.html",
+    "index.html",
+    "online-bilgi/index.html"
+   ],
+   "goo.gl": [
+    "iletisim/index.html",
+    "index.html"
+   ],
+   "youtube.com": [
+    "index.html"
+   ],
+   "suleymankaynak.com": [
+    "kadromuz/index.html"
+   ],
+   "www.anayasa.gov.tr": [
+    "kisisel-verilerin-korunmasi-ve-islenmesi-politikasi/index.html"
+   ]
+  },
+  "görsel/medya": {
+   "www.suleymankaynak.com": [
+    "kadromuz/prof-dr-suleyman-kaynak/index.html"
+   ]
+  }
+ },
+ "hatalar": []
+}
